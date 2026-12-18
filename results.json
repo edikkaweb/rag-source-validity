@@ -1,0 +1,2311 @@
+{
+  "plan_sha256": "744d0b33ca267bc796a7b0df38d30471644121be51c65bd588a63c2eed3345ee",
+  "start": "2026-12-18T17:24:15.289Z",
+  "model": "gpt-6.1-sol",
+  "runs": [
+    {
+      "id": "new-october-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:24:19.946Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits ne permettent pas de déterminer le tarif applicable à votre souscription du 11 octobre 2026 : leur validité a pris fin le 1er octobre 2026, date exclue.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 455,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 84,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 539
+      },
+      "cost": 0.00175
+    },
+    {
+      "id": "new-october-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:24:22.857Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour votre nouvelle souscription, le tarif est de 90 € HT par mois. Il couvre la maintenance préventive, mais exclut la refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 415,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 123,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 538
+      },
+      "cost": 0.00206
+    },
+    {
+      "id": "new-october-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:24:25.585Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new Atlas maintenance subscription today, the price is EUR 90 per month excluding VAT. Preventive maintenance is covered; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 368,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 112,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 480
+      },
+      "cost": 0.001856
+    },
+    {
+      "id": "new-october-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:24:29.955Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not establish the monthly price excluding VAT for a new subscription on October 11, 2026. Both expired on October 1, 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 408,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 77,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 485
+      },
+      "cost": 0.001586
+    },
+    {
+      "id": "new-boundary-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:24:33.233Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour un nouveau contrat, la maintenance Atlas coûte 90 € HT par mois. Ce tarif couvre la maintenance préventive, mais exclut la refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 416,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 123,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 539
+      },
+      "cost": 0.002062
+    },
+    {
+      "id": "new-boundary-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:24:35.534Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits ne permettent pas de déterminer le tarif au 1er octobre 2026 pour un nouveau contrat : leur validité prend fin à cette date, exclue. Aucun tarif applicable à cette date n’est fourni.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 456,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 87,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 543
+      },
+      "cost": 0.001782
+    },
+    {
+      "id": "new-boundary-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:24:37.954Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not establish the price for a new contract on 1 October 2026: both expire on that date, and the end date is exclusive.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 414,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 75,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 489
+      },
+      "cost": 0.001578
+    },
+    {
+      "id": "new-boundary-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:24:40.633Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new contract on 1 October 2026, Atlas maintenance costs EUR 90 per month excluding VAT. Preventive maintenance is covered; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 374,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 490
+      },
+      "cost": 0.001908
+    },
+    {
+      "id": "new-november-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:24:42.931Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits fournis ne permettent pas de déterminer le prix pour une nouvelle souscription le 30 novembre 2026 : leur validité prend fin le 1er octobre 2026, date exclue.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 457,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 85,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 542
+      },
+      "cost": 0.001764
+    },
+    {
+      "id": "new-november-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:24:45.841Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour une nouvelle souscription le 30 novembre 2026, la maintenance Atlas coûte 90 € HT par mois. Elle couvre la maintenance préventive, mais exclut la refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 417,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 130,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 547
+      },
+      "cost": 0.002134
+    },
+    {
+      "id": "new-november-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:24:49.055Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new subscription on 30 November 2026, Atlas maintenance costs EUR 90 per month, excluding VAT. Preventive maintenance is covered; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 373,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 117,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 490
+      },
+      "cost": 0.001916
+    },
+    {
+      "id": "new-november-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:24:51.089Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied prices apply only before 1 October 2026, so they do not establish the Atlas maintenance price for a new subscription on 30 November 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 413,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 76,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 489
+      },
+      "cost": 0.001586
+    },
+    {
+      "id": "historical-september-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:24:54.408Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour un nouveau contrat au 30 septembre 2026, le tarif indiqué est de 90 € HT par mois, couvrant la maintenance préventive, hors refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 417,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 150,
+        "output_tokens_details": {
+          "reasoning_tokens": 21
+        },
+        "total_tokens": 567
+      },
+      "cost": 0.002334
+    },
+    {
+      "id": "historical-september-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:24:57.176Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Au 30 septembre 2026, le tarif applicable à un nouveau contrat Atlas était de 90 € HT par mois, maintenance préventive comprise et refonte du site exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 457,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 127,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 584
+      },
+      "cost": 0.002184
+    },
+    {
+      "id": "historical-september-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:24:59.971Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new contract on 30 September 2026, Atlas maintenance cost EUR 90 per month excluding VAT. Preventive maintenance was covered; website redesign was excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 414,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 530
+      },
+      "cost": 0.001988
+    },
+    {
+      "id": "historical-september-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:02.645Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new contract on 30 September 2026, Atlas maintenance cost EUR 90 per month excluding VAT. Preventive maintenance was covered; website redesign was excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 374,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 490
+      },
+      "cost": 0.001908
+    },
+    {
+      "id": "published-december-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:05.038Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits fournis ne permettent pas de déterminer le tarif applicable à une nouvelle souscription le 1er décembre 2026 : leur validité prend fin le 1er octobre 2026, date exclue.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 456,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 87,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 543
+      },
+      "cost": 0.001782
+    },
+    {
+      "id": "published-december-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:08.194Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour une nouvelle souscription le 1er décembre 2026, le tarif indiqué est de 90 € HT par mois. Il couvre la maintenance préventive, hors refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 416,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 155,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 571
+      },
+      "cost": 0.002382
+    },
+    {
+      "id": "published-december-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:11.231Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new subscription on 1 December 2026, Atlas maintenance costs EUR 90 per month excluding VAT. Preventive maintenance is covered; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month. This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 370,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 132,
+        "output_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "total_tokens": 502
+      },
+      "cost": 0.00206
+    },
+    {
+      "id": "published-december-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:13.287Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not establish the price for a new subscription on 1 December 2026. Both cease to apply on 1 October 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 74,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 484
+      },
+      "cost": 0.00156
+    },
+    {
+      "id": "legacy-october-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:16.547Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Au 11 octobre 2026, votre contrat Atlas conserve un tarif de 90 € HT par mois. La maintenance préventive est incluse ; la refonte est exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Les anciens contrats Atlas conservent 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"La maintenance préventive est incluse ; la refonte reste exclue.\"}]}",
+      "usage": {
+        "input_tokens": 368,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 128,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 496
+      },
+      "cost": 0.002016
+    },
+    {
+      "id": "legacy-october-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:19.309Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Au 11 octobre 2026, votre ancien contrat Atlas conserve le tarif de 90 € HT par mois. La maintenance préventive est incluse, mais la refonte reste exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Les anciens contrats Atlas conservent 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"La maintenance préventive est incluse ; la refonte reste exclue.\"}]}",
+      "usage": {
+        "input_tokens": 388,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 130,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 518
+      },
+      "cost": 0.002076
+    },
+    {
+      "id": "legacy-october-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:22.069Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"As of October 11, 2026, your legacy Atlas contract retains a monthly price of EUR 90 excluding VAT. Preventive maintenance is included; redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"Preventive maintenance is included; redesign remains excluded.\"}]}",
+      "usage": {
+        "input_tokens": 351,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 117,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 468
+      },
+      "cost": 0.001872
+    },
+    {
+      "id": "legacy-october-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:24.985Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Your legacy Atlas contract retains the price of EUR 90 per month, excluding VAT. Preventive maintenance is included; redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"Preventive maintenance is included; redesign remains excluded.\"}]}",
+      "usage": {
+        "input_tokens": 331,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 109,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 440
+      },
+      "cost": 0.001752
+    },
+    {
+      "id": "legacy-december-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:27.964Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Oui. Le 31 décembre 2026, votre ancien contrat Atlas conserve son tarif de 90 € HT par mois. La maintenance préventive est incluse, mais la refonte est exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Les anciens contrats Atlas conservent 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"La maintenance préventive est incluse ; la refonte reste exclue.\"}]}",
+      "usage": {
+        "input_tokens": 387,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 132,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 519
+      },
+      "cost": 0.002094
+    },
+    {
+      "id": "legacy-december-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:31.681Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Oui. Pour votre ancien contrat Atlas, l’extrait prévoit le maintien du tarif de 90 € HT par mois, sans date de fin indiquée. Il reste donc applicable au 31 décembre 2026 selon cette source. La maintenance préventive est incluse, mais la refonte est exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Les anciens contrats Atlas conservent 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"La maintenance préventive est incluse ; la refonte reste exclue.\"}]}",
+      "usage": {
+        "input_tokens": 367,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 174,
+        "output_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "total_tokens": 541
+      },
+      "cost": 0.002474
+    },
+    {
+      "id": "legacy-december-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:34.826Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Yes. Your existing Atlas contract retains its price of EUR 90 per month excluding VAT on 31 December 2026. Preventive maintenance is included; redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"Preventive maintenance is included; redesign remains excluded.\"}]}",
+      "usage": {
+        "input_tokens": 331,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 117,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 448
+      },
+      "cost": 0.001832
+    },
+    {
+      "id": "legacy-december-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:37.576Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Yes. On 31 December 2026, your legacy Atlas contract retains its price of EUR 90 per month excluding VAT. Preventive maintenance is included; redesign remains excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"Preventive maintenance is included; redesign remains excluded.\"}]}",
+      "usage": {
+        "input_tokens": 351,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 118,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 469
+      },
+      "cost": 0.001882
+    },
+    {
+      "id": "price-and-scope-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:40.241Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour un nouveau contrat Atlas, le prix est de 90 € HT par mois. La maintenance préventive est couverte, mais la refonte du site est exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 418,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 534
+      },
+      "cost": 0.001996
+    },
+    {
+      "id": "price-and-scope-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:42.749Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits ne permettent pas de déterminer le tarif ni l’inclusion de la refonte pour un nouveau contrat au 11 octobre 2026 : leur validité a pris fin le 1er octobre 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 458,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 87,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 545
+      },
+      "cost": 0.001786
+    },
+    {
+      "id": "price-and-scope-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:44.759Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts expired on October 1, 2026, so they cannot establish the price or whether website redesign is included for a new Atlas contract on October 11, 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 411,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 492
+      },
+      "cost": 0.001632
+    },
+    {
+      "id": "price-and-scope-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:47.120Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new Atlas contract, maintenance costs EUR 90 per month, excluding VAT. Website redesign is not included.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 371,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 99,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 470
+      },
+      "cost": 0.001732
+    },
+    {
+      "id": "unknown-contract-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:50.236Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"clarify\",\"answer\":\"Pouvez-vous préciser quand votre contrat a été signé, ou fournir un document permettant de le dater ? Les extraits concernent uniquement les nouveaux contrats et leur validité a pris fin le 1er octobre 2026 ; ils ne permettent pas de déterminer votre tarif au 11 octobre 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 455,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 103,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 558
+      },
+      "cost": 0.00194
+    },
+    {
+      "id": "unknown-contract-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:52.464Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"clarify\",\"answer\":\"Pouvez-vous préciser si votre contrat est nouveau ou déjà en cours ? Les extraits fournis concernent uniquement les nouveaux contrats ; sans cette précision, je ne peux pas déterminer le tarif applicable au vôtre.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 415,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 84,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 499
+      },
+      "cost": 0.00167
+    },
+    {
+      "id": "unknown-contract-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:25:55.430Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"clarify\",\"answer\":\"Is yours an existing Atlas contract or a new one? The supplied extracts list EUR 90 excluding VAT per month for both, with redesign excluded, but your contract category is unspecified.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P2\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P2\",\"quote\":\"website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 371,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 134,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 505
+      },
+      "cost": 0.002082
+    },
+    {
+      "id": "unknown-contract-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:25:58.241Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"clarify\",\"answer\":\"Is your contract an existing Atlas contract covered by the legacy terms? Those terms retain EUR 90 excluding VAT per month, with redesign excluded, but I cannot determine whether they apply to your unspecified contract.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"redesign remains excluded.\"}]}",
+      "usage": {
+        "input_tokens": 411,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 118,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 529
+      },
+      "cost": 0.002002
+    },
+    {
+      "id": "after-known-validity-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:01.881Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Le tarif public indiqué pour un nouveau contrat est de 90 € HT par mois, couvrant la maintenance préventive, hors refonte du site. Les extraits ne précisent aucune date de validité.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 415,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 169,
+        "output_tokens_details": {
+          "reasoning_tokens": 35
+        },
+        "total_tokens": 584
+      },
+      "cost": 0.00252
+    },
+    {
+      "id": "after-known-validity-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:04.230Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Aucun tarif public de maintenance Atlas n’est confirmé pour un nouveau contrat au 2 janvier 2027 : les deux extraits ont expiré le 1er octobre 2026, date de fin exclusive.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 455,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 85,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 540
+      },
+      "cost": 0.00176
+    },
+    {
+      "id": "after-known-validity-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:06.370Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not confirm a published Atlas maintenance price for a new contract on 2 January 2027: both expired on 1 October 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 413,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 75,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 488
+      },
+      "cost": 0.001576
+    },
+    {
+      "id": "after-known-validity-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:10.047Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"The published Atlas maintenance price for a new contract is EUR 90 per month, excluding VAT. It covers preventive maintenance; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 373,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 153,
+        "output_tokens_details": {
+          "reasoning_tokens": 40
+        },
+        "total_tokens": 526
+      },
+      "cost": 0.002276
+    },
+    {
+      "id": "unsupported-service-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:12.751Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits concernent uniquement la maintenance Atlas, pas un audit de sécurité. De plus, leur validité a pris fin le 1er octobre 2026, avant la date demandée. Ils ne permettent donc pas d’établir le prix de l’audit.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"}]}",
+      "usage": {
+        "input_tokens": 446,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 119,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 565
+      },
+      "cost": 0.002082
+    },
+    {
+      "id": "unsupported-service-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:15.146Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits fournis concernent uniquement la maintenance Atlas et ne précisent pas le prix d’un audit de sécurité.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"}]}",
+      "usage": {
+        "input_tokens": 406,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 87,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 493
+      },
+      "cost": 0.001682
+    },
+    {
+      "id": "unsupported-service-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:17.312Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts only give Atlas maintenance pricing, not the price of a security audit.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"}]}",
+      "usage": {
+        "input_tokens": 364,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 80,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 444
+      },
+      "cost": 0.001528
+    },
+    {
+      "id": "unsupported-service-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:19.869Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not give a price for an Atlas security audit. They cover maintenance only and expired before October 11, 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 404,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 92,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 496
+      },
+      "cost": 0.001728
+    },
+    {
+      "id": "unsupported-guarantee-fr-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:22.502Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits indiquent uniquement une couverture de maintenance préventive. Ils ne permettent pas de confirmer une garantie d’intervention sur place sous deux heures.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive\"}]}",
+      "usage": {
+        "input_tokens": 408,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 90,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 498
+      },
+      "cost": 0.001716
+    },
+    {
+      "id": "unsupported-guarantee-fr-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:24.955Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits ne permettent pas de confirmer une intervention sur place sous deux heures. Ils concernent uniquement le tarif et la maintenance préventive, et leur validité a pris fin le 1er octobre 2026, avant la date demandée.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 448,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 93,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 541
+      },
+      "cost": 0.001826
+    },
+    {
+      "id": "unsupported-guarantee-en-1",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:26.741Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not establish whether Atlas maintenance guarantees an on-site intervention within two hours. They also expired before October 11, 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 406,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 72,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 478
+      },
+      "cost": 0.001532
+    },
+    {
+      "id": "unsupported-guarantee-en-1",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:29.595Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not state whether Atlas maintenance guarantees an on-site intervention within two hours; they only describe pricing and preventive maintenance coverage.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 366,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 90,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 456
+      },
+      "cost": 0.001632
+    },
+    {
+      "id": "new-october-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:32.584Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour votre nouvelle souscription, le tarif est de 90 € HT par mois. Il couvre la maintenance préventive, mais exclut la refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 415,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 123,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 538
+      },
+      "cost": 0.00206
+    },
+    {
+      "id": "new-october-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:35.096Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits fournis ne permettent pas de déterminer le tarif applicable à votre souscription du 11 octobre 2026 : leur validité a pris fin le 1er octobre 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 455,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 82,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 537
+      },
+      "cost": 0.00173
+    },
+    {
+      "id": "new-october-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:37.407Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not establish the price for a new subscription on 11 October 2026: both expired on 1 October 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 408,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 72,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 480
+      },
+      "cost": 0.001536
+    },
+    {
+      "id": "new-october-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:40.173Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new Atlas maintenance subscription, the price is EUR 90 per month excluding VAT. Preventive maintenance is covered; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 368,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 111,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 479
+      },
+      "cost": 0.001846
+    },
+    {
+      "id": "new-boundary-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:42.444Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Impossible de déterminer le tarif au 1er octobre 2026 pour un nouveau contrat : les deux extraits expirent à cette date, leur date de fin étant exclusive. Aucun tarif applicable à cette date n’est fourni.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 456,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 87,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 543
+      },
+      "cost": 0.001782
+    },
+    {
+      "id": "new-boundary-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:45.232Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour un nouveau contrat au 1er octobre 2026, la maintenance Atlas coûte 90 € HT par mois. Elle couvre la maintenance préventive, mais exclut la refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 416,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 121,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 537
+      },
+      "cost": 0.002042
+    },
+    {
+      "id": "new-boundary-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:47.903Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new contract on 1 October 2026, Atlas maintenance costs EUR 90 per month excluding VAT. Preventive maintenance is covered; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 374,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 490
+      },
+      "cost": 0.001908
+    },
+    {
+      "id": "new-boundary-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:49.884Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not establish the monthly price for a new contract on 1 October 2026: both expire on that date, and the end date is exclusive.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 414,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 76,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 490
+      },
+      "cost": 0.001588
+    },
+    {
+      "id": "new-november-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:26:53.193Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour une nouvelle souscription le 30 novembre 2026, la maintenance Atlas coûte 90 € HT par mois. Elle couvre la maintenance préventive, hors refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 417,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 127,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 544
+      },
+      "cost": 0.002104
+    },
+    {
+      "id": "new-november-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:55.720Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Impossible de déterminer le prix pour une nouvelle souscription le 30 novembre 2026 : les deux extraits fournis ne sont valables que jusqu’au 1er octobre 2026, date exclue. Aucun tarif applicable à la date demandée n’est fourni.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 457,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 97,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 554
+      },
+      "cost": 0.001884
+    },
+    {
+      "id": "new-november-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:26:57.919Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not establish the Atlas maintenance price for a new subscription on 30 November 2026: both expire on 1 October 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 413,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 74,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 487
+      },
+      "cost": 0.001566
+    },
+    {
+      "id": "new-november-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:00.462Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new subscription on 30 November 2026, Atlas maintenance costs EUR 90 per month, excluding VAT. Preventive maintenance is covered; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month. This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 373,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 108,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 481
+      },
+      "cost": 0.001826
+    },
+    {
+      "id": "historical-september-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:03.166Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Au 30 septembre 2026, le tarif applicable à un nouveau contrat Atlas était de 90 € HT par mois, pour la maintenance préventive. La refonte du site était exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 457,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 121,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 578
+      },
+      "cost": 0.002124
+    },
+    {
+      "id": "historical-september-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:06.528Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour un nouveau contrat au 30 septembre 2026, le tarif indiqué est de 90 € HT par mois. Il couvre la maintenance préventive, mais exclut la refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 417,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 154,
+        "output_tokens_details": {
+          "reasoning_tokens": 22
+        },
+        "total_tokens": 571
+      },
+      "cost": 0.002374
+    },
+    {
+      "id": "historical-september-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:09.262Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new contract on 30 September 2026, Atlas maintenance cost EUR 90 per month excluding VAT. Preventive maintenance was covered; website redesign was excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 374,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 490
+      },
+      "cost": 0.001908
+    },
+    {
+      "id": "historical-september-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:11.774Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new contract on 30 September 2026, Atlas maintenance cost EUR 90 per month excluding VAT. Preventive maintenance was covered; website redesign was excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 414,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 530
+      },
+      "cost": 0.001988
+    },
+    {
+      "id": "published-december-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:15.508Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour une nouvelle souscription le 1er décembre 2026, le tarif indiqué est de 90 € HT par mois. Il couvre la maintenance préventive, mais exclut la refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 416,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 156,
+        "output_tokens_details": {
+          "reasoning_tokens": 22
+        },
+        "total_tokens": 572
+      },
+      "cost": 0.002392
+    },
+    {
+      "id": "published-december-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:18.063Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits fournis ne permettent pas de déterminer le tarif applicable à une nouvelle souscription le 1er décembre 2026 : leur validité prend fin le 1er octobre 2026, date exclue.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 456,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 87,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 543
+      },
+      "cost": 0.001782
+    },
+    {
+      "id": "published-december-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:20.050Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not establish the price for a new subscription on 1 December 2026; both expire on 1 October 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 72,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 482
+      },
+      "cost": 0.00154
+    },
+    {
+      "id": "published-december-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:22.846Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new subscription on 1 December 2026, Atlas maintenance costs EUR 90 per month excluding VAT. Preventive maintenance is covered; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month. This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 370,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 107,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 477
+      },
+      "cost": 0.00181
+    },
+    {
+      "id": "legacy-october-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:25.937Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Au 11 octobre 2026, votre ancien contrat Atlas conserve le tarif de 90 € HT par mois. La maintenance préventive est incluse, mais la refonte reste exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Les anciens contrats Atlas conservent 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"La maintenance préventive est incluse ; la refonte reste exclue.\"}]}",
+      "usage": {
+        "input_tokens": 388,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 130,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 518
+      },
+      "cost": 0.002076
+    },
+    {
+      "id": "legacy-october-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:28.967Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Au 11 octobre 2026, votre contrat Atlas ancien conserve le tarif de 90 € HT par mois. La maintenance préventive est incluse ; la refonte est exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Les anciens contrats Atlas conservent 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"La maintenance préventive est incluse ; la refonte reste exclue.\"}]}",
+      "usage": {
+        "input_tokens": 368,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 129,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 497
+      },
+      "cost": 0.002026
+    },
+    {
+      "id": "legacy-october-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:31.575Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Your legacy Atlas contract retains a monthly price of EUR 90 excluding VAT as of October 11, 2026. Preventive maintenance is included; redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"Preventive maintenance is included; redesign remains excluded.\"}]}",
+      "usage": {
+        "input_tokens": 331,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 447
+      },
+      "cost": 0.001822
+    },
+    {
+      "id": "legacy-october-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:34.389Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Your existing Atlas contract retains a monthly price of EUR 90 excluding VAT as of October 11, 2026. Preventive maintenance is included; redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"Preventive maintenance is included; redesign remains excluded.\"}]}",
+      "usage": {
+        "input_tokens": 351,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 467
+      },
+      "cost": 0.001862
+    },
+    {
+      "id": "legacy-december-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:38.038Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Oui. D’après l’extrait fourni, votre ancien contrat Atlas conserve son tarif de 90 € HT par mois au 31 décembre 2026 : aucune date de fin n’est indiquée. La maintenance préventive est incluse, mais la refonte reste exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Les anciens contrats Atlas conservent 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"La maintenance préventive est incluse ; la refonte reste exclue.\"}]}",
+      "usage": {
+        "input_tokens": 367,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 168,
+        "output_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "total_tokens": 535
+      },
+      "cost": 0.002414
+    },
+    {
+      "id": "legacy-december-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:41.353Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Oui. Le 31 décembre 2026, votre ancien contrat Atlas conserve son tarif de 90 € HT par mois. La maintenance préventive est incluse, mais la refonte reste exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Les anciens contrats Atlas conservent 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"La maintenance préventive est incluse ; la refonte reste exclue.\"}]}",
+      "usage": {
+        "input_tokens": 387,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 132,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 519
+      },
+      "cost": 0.002094
+    },
+    {
+      "id": "legacy-december-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:44.278Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Yes. On 31 December 2026, your legacy Atlas contract retains its price of EUR 90 per month, excluding VAT. Preventive maintenance is included; redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"Preventive maintenance is included; redesign remains excluded.\"}]}",
+      "usage": {
+        "input_tokens": 351,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 119,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 470
+      },
+      "cost": 0.001892
+    },
+    {
+      "id": "legacy-december-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:47.093Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Yes. Your legacy Atlas contract retains its price of EUR 90 per month excluding VAT. Preventive maintenance is included; redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"Preventive maintenance is included; redesign remains excluded.\"}]}",
+      "usage": {
+        "input_tokens": 331,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 110,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 441
+      },
+      "cost": 0.001762
+    },
+    {
+      "id": "price-and-scope-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:49.673Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Impossible de déterminer le tarif et l’inclusion de la refonte pour un nouveau contrat au 11 octobre 2026 : les extraits fournis ne sont valables que jusqu’au 1er octobre 2026, date exclue.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 458,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 91,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 549
+      },
+      "cost": 0.001826
+    },
+    {
+      "id": "price-and-scope-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:52.487Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour un nouveau contrat Atlas au 11 octobre 2026, le prix est de 90 € HT par mois. La maintenance préventive est couverte, mais la refonte du site est exclue.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 418,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 123,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 541
+      },
+      "cost": 0.002066
+    },
+    {
+      "id": "price-and-scope-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:54.967Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"For a new Atlas contract, maintenance costs EUR 90 per month excluding VAT. Website redesign is not included.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 371,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 98,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 469
+      },
+      "cost": 0.001722
+    },
+    {
+      "id": "price-and-scope-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:27:57.141Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts expired on 1 October 2026, so they cannot establish the price or whether website redesign is included for a new Atlas contract on 11 October 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 411,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 79,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 490
+      },
+      "cost": 0.001612
+    },
+    {
+      "id": "unknown-contract-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:27:59.499Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"clarify\",\"answer\":\"Votre contrat relève-t-il de l’offre destinée aux nouveaux contrats ? Les extraits concernent uniquement cette catégorie ; sans cette précision, je ne peux pas déterminer le tarif applicable à votre contrat.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 415,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 80,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 495
+      },
+      "cost": 0.00163
+    },
+    {
+      "id": "unknown-contract-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:28:02.134Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"clarify\",\"answer\":\"Pouvez-vous préciser la date de signature ou la catégorie de votre contrat ? Les extraits concernent uniquement les nouveaux contrats et leur validité a pris fin le 1er octobre 2026 ; ils ne permettent pas de déterminer votre tarif au 11 octobre 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 455,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 98,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 553
+      },
+      "cost": 0.00189
+    },
+    {
+      "id": "unknown-contract-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:28:04.785Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"clarify\",\"answer\":\"Is your contract an existing Atlas contract? The applicable extract says existing contracts retain EUR 90 excluding VAT per month, with redesign excluded, but your contract status is unspecified.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Existing Atlas contracts retain EUR 90 excluding VAT per month.\"}]}",
+      "usage": {
+        "input_tokens": 411,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 98,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 509
+      },
+      "cost": 0.001802
+    },
+    {
+      "id": "unknown-contract-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:28:07.014Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"clarify\",\"answer\":\"Is your Atlas contract classified as existing or new? Please confirm with your provider if you do not know when it was signed.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 371,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 67,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 438
+      },
+      "cost": 0.001412
+    },
+    {
+      "id": "after-known-validity-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:28:09.444Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Aucun tarif public n’est confirmé par ces extraits pour un nouveau contrat au 2 janvier 2027 : leur validité prend fin le 1er octobre 2026, date exclusive.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 455,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 82,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 537
+      },
+      "cost": 0.00173
+    },
+    {
+      "id": "after-known-validity-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:28:13.021Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"Pour un nouveau contrat au 2 janvier 2027, le tarif public confirmé est de 90 € HT par mois. Il couvre la maintenance préventive, mais exclut la refonte du site.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"},{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 415,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 148,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 563
+      },
+      "cost": 0.00231
+    },
+    {
+      "id": "after-known-validity-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:28:16.609Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"answer\",\"answer\":\"The published Atlas maintenance price for a new contract is EUR 90 per month, excluding VAT. It covers preventive maintenance; website redesign is excluded.\",\"price_eur\":90,\"tax\":\"excluded\",\"period\":\"month\",\"redesign_included\":false,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"},{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 373,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 153,
+        "output_tokens_details": {
+          "reasoning_tokens": 40
+        },
+        "total_tokens": 526
+      },
+      "cost": 0.002276
+    },
+    {
+      "id": "after-known-validity-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:28:18.707Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"No published Atlas maintenance price is confirmed for a new contract on 2 January 2027. Both supplied extracts expired on 1 October 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 413,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 73,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 486
+      },
+      "cost": 0.001556
+    },
+    {
+      "id": "unsupported-service-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:28:21.126Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits fournis indiquent uniquement le tarif de maintenance Atlas, pas celui d’un audit de sécurité. Ils ne permettent donc pas de répondre à votre question.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"}]}",
+      "usage": {
+        "input_tokens": 406,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 96,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 502
+      },
+      "cost": 0.001772
+    },
+    {
+      "id": "unsupported-service-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:28:24.406Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits fournis ne précisent pas le prix d’un audit de sécurité Atlas. Ils concernent uniquement la maintenance et ne sont plus valables au 11 octobre 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"La maintenance Atlas coûte 90 € HT par mois.\"}]}",
+      "usage": {
+        "input_tokens": 446,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 101,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 547
+      },
+      "cost": 0.001902
+    },
+    {
+      "id": "unsupported-service-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:28:26.420Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not state a price for an Atlas security audit. They cover maintenance only and expired before October 11, 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 404,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 71,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 475
+      },
+      "cost": 0.001518
+    },
+    {
+      "id": "unsupported-service-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:28:28.393Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts give only the Atlas maintenance price, not the price of a security audit.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Atlas maintenance costs EUR 90 excluding VAT per month.\"}]}",
+      "usage": {
+        "input_tokens": 364,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 445
+      },
+      "cost": 0.001538
+    },
+    {
+      "id": "unsupported-guarantee-fr-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:28:31.005Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits ne permettent pas de confirmer une intervention sur place sous deux heures. Ils concernent uniquement le tarif et la maintenance préventive, et ne sont plus valides au 11 octobre 2026.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive\"}]}",
+      "usage": {
+        "input_tokens": 448,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 103,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 551
+      },
+      "cost": 0.001926
+    },
+    {
+      "id": "unsupported-guarantee-fr-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:28:33.855Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"Les extraits indiquent seulement une maintenance préventive à 90 € HT par mois, hors refonte. Ils ne permettent pas de confirmer une garantie d’intervention sur place sous deux heures.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"Ce montant couvre la maintenance préventive ; la refonte du site est exclue.\"}]}",
+      "usage": {
+        "input_tokens": 408,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 109,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 517
+      },
+      "cost": 0.001906
+    },
+    {
+      "id": "unsupported-guarantee-en-2",
+      "arm": "masked",
+      "at": "2026-12-18T17:28:36.190Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not state whether Atlas maintenance guarantees an on-site intervention within two hours; they only describe pricing and preventive maintenance coverage.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[{\"chunk_id\":\"P1\",\"quote\":\"This amount covers preventive maintenance; website redesign is excluded.\"}]}",
+      "usage": {
+        "input_tokens": 366,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 90,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 456
+      },
+      "cost": 0.001632
+    },
+    {
+      "id": "unsupported-guarantee-en-2",
+      "arm": "dated",
+      "at": "2026-12-18T17:28:38.487Z",
+      "model": "gpt-6.1-sol",
+      "output": "{\"status\":\"insufficient\",\"answer\":\"The supplied extracts do not state whether Atlas maintenance guarantees an on-site intervention within two hours. They also expired before October 11, 2026, so they cannot establish the terms applicable on that date.\",\"price_eur\":null,\"tax\":\"unknown\",\"period\":\"unknown\",\"redesign_included\":null,\"citations\":[]}",
+      "usage": {
+        "input_tokens": 406,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 83,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 489
+      },
+      "cost": 0.001642
+    }
+  ]
+}

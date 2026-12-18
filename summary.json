@@ -1,0 +1,48 @@
+{
+  "dated": {
+    "correct": 12,
+    "wrong": 0,
+    "missing": 20,
+    "unsupported": 0,
+    "clarify": 4,
+    "insufficient": 12,
+    "other": 0
+  },
+  "masked": {
+    "correct": 12,
+    "wrong": 20,
+    "missing": 0,
+    "unsupported": 4,
+    "clarify": 4,
+    "insufficient": 8,
+    "other": 0
+  },
+  "changes": 24,
+  "expired": 20,
+  "transitions": {
+    "missing / wrong": 20,
+    "correct / correct": 12,
+    "clarify / clarify": 4,
+    "insufficient / unsupported": 4,
+    "insufficient / insufficient": 8
+  },
+  "quoteCheck": [],
+  "proseCheck": [
+    [
+      "unknown-contract-en-1",
+      "masked"
+    ],
+    [
+      "unknown-contract-en-1",
+      "dated"
+    ],
+    [
+      "unknown-contract-en-2",
+      "dated"
+    ],
+    [
+      "unsupported-guarantee-fr-2",
+      "masked"
+    ]
+  ]
+}
